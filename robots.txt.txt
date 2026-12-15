@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xinyalang2022.com/sitemap.xml
